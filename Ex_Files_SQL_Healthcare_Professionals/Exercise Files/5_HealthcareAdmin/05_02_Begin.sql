@@ -1,0 +1,1 @@
+--Build a query to ensure the patients are getting their lab tests done on the same day as their visit

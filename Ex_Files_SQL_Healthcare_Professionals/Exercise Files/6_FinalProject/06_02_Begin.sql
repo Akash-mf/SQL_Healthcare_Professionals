@@ -1,0 +1,1 @@
+--What is the demographic profile of the patient population, including age and gender distribution?
